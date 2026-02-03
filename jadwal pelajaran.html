@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Jadwal Pelajaran</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:'Poppins', Arial, sans-serif;
+    padding:40px;
+    background:
+      radial-gradient(circle at 15% 20%, #ffffff80 18%, transparent 19%),
+      radial-gradient(circle at 80% 35%, #ffffff80 16%, transparent 17%),
+      repeating-linear-gradient(
+        135deg,
+        #cfe9ff,
+        #cfe9ff 25px,
+        #e9f4ff 25px,
+        #e9f4ff 50px
+      );
+}
+
+h1{
+    text-align:center;
+    color:#2c4a6e;
+    letter-spacing:4px;
+    margin-bottom:50px;
+}
+
+.schedule{
+    max-width:950px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:32px;
+}
+
+.day{
+    background:#9ec7ea;
+    border-radius:32px;
+    padding:24px;
+    min-height:260px;
+    box-shadow:0 14px 30px rgba(0,0,0,0.15);
+    position:relative;
+    overflow:hidden;
+}
+
+.day::before{
+    content:"☁️ ✨";
+    position:absolute;
+    top:10px;
+    right:14px;
+    font-size:22px;
+    opacity:0.8;
+}
+
+.day::after{
+    content:"🧋 ☕ 🥤";
+    position:absolute;
+    bottom:10px;
+    left:14px;
+    font-size:26px;
+    opacity:0.9;
+}
+
+.day h2{
+    margin-top:0;
+    color:#ffffff;
+    text-align:center;
+    font-weight:600;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+li{
+    background:rgba(255,255,255,0.8);
+    padding:10px 14px;
+    border-radius:18px;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.break{
+    background:rgba(255,255,255,0.45);
+    font-style:italic;
+    text-align:center;
+}
+
+.pulang{
+    background:#ffffff;
+    font-weight:600;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    margin-top:50px;
+    color:#4a6b8a;
+    font-size:13px;
+}
+
+@media(max-width:600px){
+    .schedule{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>☁️ JADWAL PELAJARAN ☁️</h1>
+
+<div class="schedule">
+
+<!-- SENIN -->
+<div class="day">
+<h2>Senin</h2>
+<ul>
+<li>Microsoft Office Specialist (07:50 - 09:10)</li>
+<li class="break">Istirahat (09:10 - 09:30)</li>
+<li>Bahasa Inggris (09:30 - 10:50)</li>
+<li>Produktif (10:50 - 12:10)</li>
+<li class="break">Istirahat (12:10 - 13:00)</li>
+<li>Produktif (13:00 - 14:20)</li>
+<li class="pulang">Pulang (14:20)</li>
+</ul>
+</div>
+
+<!-- SELASA -->
+<div class="day">
+<h2>Selasa</h2>
+<ul>
+<li>Kreativitas Inovasi & Kewirausahaan (06:30 - 07:50)</li>
+<li>Bahasa Jepang (07:50 - 09:10)</li>
+<li class="break">Istirahat (09:10 - 09:30)</li>
+<li>Projek Kejuruan (09:30 - 10:50)</li>
+<li>Kreativitas Inovasi & Kewirausahaan (10:50 - 12:10)</li>
+<li class="break">Istirahat (12:10 - 13:00)</li>
+<li>Bahasa Indonesia (13:00 - 14:20)</li>
+<li class="pulang">Pulang (14:20)</li>
+</ul>
+</div>
+
+<!-- RABU -->
+<div class="day">
+<h2>Rabu</h2>
+<ul>
+<li>Produktif (06:30 - 07:50)</li>
+<li>Matematika (07:50 - 09:10)</li>
+<li class="break">Istirahat (09:10 - 09:30)</li>
+<li>Bahasa Inggris (09:30 - 10:50)</li>
+<li>Bahasa Indonesia (10:50 - 12:10)</li>
+<li class="break">Istirahat (12:10 - 13:00)</li>
+<li>Pendidikan Pancasila (13:00 - 14:20)</li>
+<li class="pulang">Pulang (14:20)</li>
+</ul>
+</div>
+
+<!-- KAMIS -->
+<div class="day">
+<h2>Kamis</h2>
+<ul>
+<li>Produktif (06:30 - 09:10)</li>
+<li class="break">Istirahat (09:10 - 09:30)</li>
+<li>Sejarah (09:30 - 10:50)</li>
+<li>Matematika (10:50 - 12:10)</li>
+<li class="break">Istirahat (12:10 - 13:00)</li>
+<li>PJOK (13:00 - 14:20)</li>
+<li class="pulang">Pulang (14:20)</li>
+</ul>
+</div>
+
+<!-- JUMAT -->
+<div class="day">
+<h2>Jumat</h2>
+<ul>
+<li>PABP (06:30 - 07:50)</li>
+<li>Bahasa Sunda (07:50 - 09:10)</li>
+<li class="break">Istirahat (09:10 - 10:00)</li>
+<li>BK (10:00 - 11:00)</li>
+</ul>
+</div>
+
+<!-- SABTU -->
+<div class="day">
+<h2>Sabtu</h2>
+<ul>
+<li class="pulang">Libur 🎉</li>
+</ul>
+</div>
+
+</div>
+
+<footer>
+© Jadwal Pelajaran | Biru Aesthetic ☁️🧋
+</footer>
+
+</body>
+</html>
